@@ -10,8 +10,4 @@ build/
 *.log
 .env
 .env.*
-!.env.example
-!junior/.env.example
-!junior/.env
-!junior/.env.*
-
+!**/.env.example
